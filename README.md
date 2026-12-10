@@ -5,7 +5,7 @@
 <h1 align="center">Обнаружение LLM-агентами проблем качества данных при построении ML-пайплайнов</h1>
 <p align="center"><b>Влияние обратной связи от исполнения кода и модели-критика</b></p>
 
-<p align="center">![Python](https://img.shields.io/badge/Python-3.12-0541F0?style=flat-square) ![Модель](https://img.shields.io/badge/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C-Claude%20Haiku%205.5-0A1E64?style=flat-square) ![Запусков](https://img.shields.io/badge/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2-304-37EBFF?style=flat-square) ![Язык](https://img.shields.io/badge/%D0%AF%D0%B7%D1%8B%D0%BA-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-505569?style=flat-square)</p>
+<p align="center"><img src="https://img.shields.io/badge/Python-3.12-0541F0?style=flat-square" alt="Python"> <img src="https://img.shields.io/badge/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C-Claude%20Haiku%205.5-0A1E64?style=flat-square" alt="Модель"> <img src="https://img.shields.io/badge/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2-304-37EBFF?style=flat-square" alt="Запусков"> <img src="https://img.shields.io/badge/%D0%AF%D0%B7%D1%8B%D0%BA-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-505569?style=flat-square" alt="Язык"></p>
 
 <p align="center">
   <a href="paper/ru/statya_biznes.pdf"><b>📄 Статья (PDF)</b></a> ·
