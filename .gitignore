@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.log
+*.err
+# Папки отдельных запусков агента: файлы данных и код агента, воссоздаются запуском
+experiment/runs/
+experiment/runs_cli/
+experiment/.cli_sessions/
+experiment/data/*.csv
