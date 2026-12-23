@@ -11,5 +11,5 @@ def score(pred_path, y_test):
             "accuracy": accuracy_score(y_test, pred),
             "f1_macro": f1_score(y_test, pred, average="macro"),
         }
-    except (ValueError, KeyError) as e:
+    except (OSError, ValueError, KeyError, TypeError) as e:
         return {"error": f"неверный формат предсказаний: {e}"}

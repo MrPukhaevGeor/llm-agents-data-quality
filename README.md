@@ -1,21 +1,20 @@
-<p align="center">
-  <img src="docs/banner.png" alt="LLM-агенты и качество данных" width="100%">
-</p>
+# Data quality in LLM-generated ML pipelines
 
-<h1 align="center">Обнаружение LLM-агентами проблем качества данных при построении ML-пайплайнов</h1>
-<p align="center">Влияние обратной связи от исполнения кода и модели-критика</p>
+**Обнаружение LLM-агентами проблем качества данных при построении ML-пайплайнов: влияние обратной связи от исполнения кода и модели-критика**
 
-<p align="center"><img src="https://img.shields.io/badge/Python-3.12-0541F0?style=flat-square" alt="Python"> <img src="https://img.shields.io/badge/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C-Claude%20Haiku%205.5-0A1E64?style=flat-square" alt="Модель"> <img src="https://img.shields.io/badge/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2-304-37EBFF?style=flat-square" alt="Запусков"> <img src="https://img.shields.io/badge/%D0%AF%D0%B7%D1%8B%D0%BA-%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-505569?style=flat-square" alt="Язык"></p>
+[Paper (Russian, PDF)](paper/ru/statya_biznes.pdf) · [Experimental results](#основные-результаты) · [Reproduction](#воспроизведение-анализа)
 
-<p align="center">
-  <a href="paper/ru/statya_biznes.pdf">Статья (PDF)</a> ·
-  <a href="#основные-результаты">Результаты</a> ·
-  <a href="#предлагаемый-процесс-приёмки">Процесс</a> ·
-  <a href="#экономическая-оценка">Экономика</a> ·
-  <a href="#воспроизведение-анализа">Воспроизведение</a>
-</p>
+## English summary
 
----
+Can an LLM-written training pipeline recognize problems in its input data, or does good predictive accuracy hide them? This study compares four feedback conditions using six public tabular datasets and controlled missing values, duplicates and target leakage. The analysis contains 304 recorded runs across two separate experimental batches.
+
+In the second batch, all 37 scored leakage cases without a data-aware critic relied on the synthetic leakage feature. A critic shown the code and five rows of data explicitly named the feature in 18 of 18 cases, and none of the 12 scored runs in that condition relied on it. Execution feedback, in contrast, prevented final execution failures in its 36 runs.
+
+These results concern one model and a deliberately conspicuous synthetic leakage feature. The combination of execution feedback and data-aware review was proposed, not tested as a fifth condition. The two batches are reported separately.
+
+The saved results can be analysed without an API key or additional model calls. The original paper and the detailed methodological notes below are in Russian.
+
+**Safety note:** the experiment's subprocess runner limits execution time but does not isolate generated code from the host filesystem or credentials. Reproduce the saved-result analysis locally; only run new generated programs inside an appropriately isolated disposable environment.
 
 ## Описание работы
 
